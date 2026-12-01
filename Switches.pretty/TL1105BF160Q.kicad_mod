@@ -1,0 +1,252 @@
+(footprint "TL1105BF160Q"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "SW**"
+		(at -1.64 -4.84 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "641af2e3-114f-4390-92cd-d479698e62a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TL1105BF160Q"
+		(at 0 1.8 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b2641438-1432-4d0a-8f2c-94e1d0135d47")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://configured-product-images.s3.amazonaws.com/Datasheets/TL1105.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b56ae225-3850-46e4-a92e-4b4e3cdbc8cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "TL1105BF160Q"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "92473a58-8e64-4c02-bed9-ee1136e1d269")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.3 -0.8)
+		(end -3.3 0.8)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "657c3cfe-25ce-4eab-b659-4efb4aea09d0")
+	)
+	(fp_line
+		(start -2.3 -3.3)
+		(end 2.3 -3.3)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9bad7dc9-9a5d-4ac6-97ff-b12ce5617451")
+	)
+	(fp_line
+		(start -2.3 3.3)
+		(end 2.3 3.3)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "929d931e-1fb3-410d-ac21-ed5db439e0c7")
+	)
+	(fp_line
+		(start 0 -3.3)
+		(end 0 -1.53)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "06aba875-8114-4516-a211-e4cc5e151b4e")
+	)
+	(fp_line
+		(start 0 3.3)
+		(end 0 1.53)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a38fb20a-8453-45b4-b78c-8926a062b51a")
+	)
+	(fp_line
+		(start 1.15 -1.25)
+		(end 1.15 1.25)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a3a2a74c-7ed7-4b2b-ba08-ad5a877746d2")
+	)
+	(fp_line
+		(start 1.15 0)
+		(end 1.7 0)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3fe50f28-84c8-45bb-ac50-a998f6e1963b")
+	)
+	(fp_line
+		(start 3.3 -0.8)
+		(end 3.3 0.8)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ca905696-e4a3-48ff-b9d5-c18a0e335ca8")
+	)
+	(fp_circle
+		(center 0 -1.19)
+		(end 0.29 -1.31)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1176f317-b6b6-4d2f-9919-8cd66889c149")
+	)
+	(fp_circle
+		(center 0 1.19)
+		(end 0.29 1.07)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "8f10ce45-703f-416a-b52d-b5a97bbc77f1")
+	)
+	(fp_rect
+		(start -3.25 -3.25)
+		(end 3.25 3.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "40d8a133-c622-49a4-bf7c-ce15fc53bc51")
+	)
+	(fp_line
+		(start -1.7 -3)
+		(end -3 -1.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3ddf78c4-0b39-44ce-9d2b-77a5d8fd93c4")
+	)
+	(fp_rect
+		(start -3 -3)
+		(end 3 3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4badceb4-a2d1-41f4-8420-d7c8a9fef612")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "282a3347-1a44-4a2e-8eb0-612818d6a2bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -3.25 -2.25)
+		(size 2.413 2.413)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.2)
+		(uuid "ae85ff1e-5c24-46e4-9112-4cc05731cb3a")
+	)
+	(pad "2" thru_hole circle
+		(at 3.25 -2.25)
+		(size 2.413 2.413)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.2)
+		(uuid "1aa2c5dd-ac4b-4e9a-9377-093bd2dac2ac")
+	)
+	(pad "3" thru_hole circle
+		(at -3.25 2.25)
+		(size 2.413 2.413)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.2)
+		(uuid "c7b2aa52-0f2b-41dc-b4fc-82017e0eea23")
+	)
+	(pad "4" thru_hole circle
+		(at 3.25 2.25)
+		(size 2.413 2.413)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.2)
+		(uuid "414de1fc-fa50-40f8-baac-2761263281e7")
+	)
+	(embedded_fonts no)
+	(model "${AMACANIP_LIBRARY}/3DModels/Switches/141_TL1105BFxxxx.stp"
+		(offset
+			(xyz 0 0 1.905)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

@@ -1,0 +1,133 @@
+(footprint "ROX_THT"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "R**"
+		(at -4.01 -3.25 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "96529a26-bc29-4298-821d-ba209667f08a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ROX_THT"
+		(at 0 2.77 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "20e653f2-4b0e-4aab-9bfb-6bc46b0446c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eea7be17-e95f-4264-afbd-aca446617c81")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb279e6c-7f3d-4316-9ab1-2d967a63ffa6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -5.55 -2.2)
+		(end 5.55 2.2)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ff6cfcbb-b425-42f5-ba32-fab09249ab0d")
+	)
+	(fp_rect
+		(start -5.25 -2)
+		(end 5.25 2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "31db69bd-b84c-47c1-95a6-594a32f7f004")
+	)
+	(fp_rect
+		(start -5 -1.75)
+		(end 5 1.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f3c218a1-7b18-4a90-b7de-14080c0a38f6")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3a40f121-ffb3-43bd-9dd1-88465ed6fcb8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -7 0)
+		(size 2.032 2.032)
+		(drill 0.9398)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.2)
+		(uuid "a58ad24e-5c81-4a77-b07e-3e5ac4e57296")
+	)
+	(pad "2" thru_hole circle
+		(at 7 0)
+		(size 2.032 2.032)
+		(drill 0.9398)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.2)
+		(uuid "4468f7d7-b7e2-4c5c-bb6e-238571fe76a5")
+	)
+	(embedded_fonts no)
+	(model "${AMACANIP_LIBRARY}/3DModels/Resistors/ROX1S_TYCO_TYC.STEP"
+		(offset
+			(xyz 0 0 1.8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -90)
+		)
+	)
+)
